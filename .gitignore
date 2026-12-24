@@ -1,0 +1,18 @@
+build/
+out/
+*.asi
+*.dll
+*.exe
+*.lib
+*.obj
+*.pdb
+*.log
+# never: game files and character models
+*.bin
+*.rpf
+*.yft
+*.ydd
+*.ytd
+*.fbx
+*.blend
+values.ini
