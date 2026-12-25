@@ -1,0 +1,66 @@
+// Where the wings and the clothes of the tested character hang. Taken from its model.
+#pragma once
+#include "tail.h"
+namespace wardrobe {
+struct Wing { int tag[3]; tail::V place[3], tip; };          // shoulder, wrist, fingers: against SKEL_Spine3 at rest, x left, y back, z up
+constexpr Wing kWing[2] = {
+    {{0xE300, 0xFDDA, 0x4804}, {{0.0844f, 0.1263f, 0.2196f}, {0.3188f, 0.0794f, 0.4446f}, {0.5813f, 0.2294f, -0.1741f}}, {0.8656f, 0.1326f, -0.8893f}},
+    {{0xCB11, 0xFD3A, 0x3015}, {{-0.0844f, 0.1263f, 0.2196f}, {-0.3187f, 0.0794f, 0.4446f}, {-0.5812f, 0.2294f, -0.1741f}}, {-0.8656f, 0.1326f, -0.8893f}}};
+struct Copy { int outfit, of, tag; };                        // a bone that only carries clothes of OUTFIT and goes wherever the body's bone OF goes
+constexpr int kOutfits = 2;
+constexpr Copy kCopy[] = {
+    {0, 0xDB88, 0x1278},
+    {0, 0xFFC6, 0x0D94},
+    {0, 0x384E, 0xDF3E},
+    {0, 0x1AE4, 0x2583},
+    {0, 0x384D, 0x9FE0},
+    {0, 0xD750, 0xCB27},
+    {0, 0xA930, 0xCBC7},
+    {0, 0x93F1, 0xD895},
+    {0, 0x5226, 0xD34A},
+    {0, 0xB3F1, 0xCFEF},
+    {0, 0x384F, 0xD568},
+    {0, 0xB18E, 0x6144},
+    {0, 0x836E, 0xE1A5},
+    {0, 0xCF59, 0x472F},
+    {0, 0xD1AB, 0x16AC},
+    {0, 0xD3AB, 0x1F52},
+    {0, 0xD612, 0x0F3D},
+    {0, 0xA139, 0xD18F},
+    {0, 0x7612, 0x5712},
+    {0, 0x384C, 0xCC33},
+    {0, 0x384B, 0xDF3B},
+    {0, 0x384A, 0xE556},
+    {0, 0x3850, 0x9EDF},
+    {0, 0x37CC, 0x4E58},
+    {0, 0x37CB, 0x408F},
+    {0, 0x872E, 0xDB46},
+    {0, 0x590E, 0xE545},
+    {1, 0xDB88, 0x0DF7},
+    {1, 0xFFC6, 0x973F},
+    {1, 0x1AE4, 0x7F50},
+    {1, 0x384F, 0xE1C0},
+    {1, 0x384E, 0xDE9E},
+    {1, 0x3850, 0xE28A},
+    {1, 0xD750, 0xB3FE},
+    {1, 0xA930, 0x3FCF},
+    {1, 0x384D, 0x21B2},
+    {1, 0xD612, 0xD540},
+    {1, 0xB3F1, 0x87AE},
+    {1, 0x93F1, 0xF5BC},
+    {1, 0x7612, 0x0EDD},
+    {1, 0xB18E, 0x7839},
+    {1, 0x836E, 0x86A3},
+    {1, 0xD3AB, 0xE546},
+    {1, 0xD1AB, 0xDB45},
+    {1, 0xCF59, 0x080C},
+    {1, 0xA139, 0x10B2},
+    {1, 0x37CB, 0x0B04},
+    {1, 0x37CC, 0x9EE0},
+    {1, 0x384C, 0x0336},
+    {1, 0x384A, 0xEDFC},
+    {1, 0x384B, 0xDE9B},
+    {1, 0x872E, 0xDAD9},
+    {1, 0x590E, 0xC2EA}};
+constexpr int kCopies = int(sizeof kCopy / sizeof *kCopy);
+}  // namespace wardrobe
