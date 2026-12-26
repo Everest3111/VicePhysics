@@ -19,7 +19,6 @@ Seen in the game and fine: changing between the two outfits, wings on and off, w
 look from far away. Not seen yet, or not long enough:
 
 - **Falling or getting knocked over** as Lucia: do clothes and wings stay on the body?
-- **Skirts while walking**
 - **Changing between Jason and Lucia:** are face, tail and clothes right each time?
 - **The [twelve-bone tail](docs/MODELS.md#six-more-joints-for-a-smoother-tail)** (new): does it keep its shape, also with more body fat or muscle?
 - **Ears, mane and face** while talking
