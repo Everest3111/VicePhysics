@@ -1,5 +1,5 @@
 <h1 align="center">VicePhysics</h1>
-<p align="center"><b>Real-time dynamic physics, eye simulation and experimental facial expressions for <a href="https://github.com/FrosttysBots/VicePeds">VicePeds</a> characters.</b><br>With a clear first-person view, parts that stick out hidden in vehicles, and consumables (food, drinks etc.) that properly reach the mouth.</p>
+<p align="center"><b>Real-time dynamic physics, experimental eye and facial expressions support for <a href="https://github.com/FrosttysBots/VicePeds">VicePeds</a> characters.</b><br>With a clear first-person view, parts that stick out hidden in vehicles, and consumables (food, drinks etc.) that properly reach the mouth.</p>
 <p align="center">
   <a href="#will-it-work-with-my-character">Will it work?</a> ·
   <a href="#install">Install</a> ·
